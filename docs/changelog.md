@@ -140,3 +140,6 @@
 - bugfix: quote primary key column names when building `nodeId`
 
 ## master
+
+- bugfix: release cached schema metadata from older schema versions in long-lived connections
+- bugfix: validate `BigInt` input values before passing them to Postgres
